@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+    --font-roboto: "Roboto", sans-serif;
+}
+
+.container1 {
+    max-width: 1440px;
+    width: 90%;
+    margin: 0 auto;
+}
